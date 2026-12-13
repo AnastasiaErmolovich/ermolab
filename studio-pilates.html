@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебный концепт сайта студии пилатеса LENTO.">
+  <meta name="theme-color" content="#f5f0e8">
+  <title>LENTO — студия движения · демо ERMOLAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f5f0e8;--paper:#fffdf9;--ink:#24221f;--muted:#716a60;--line:#ded5c9;--wine:#77443d;--sage:#a8ad98;--sand:#d9c6ae}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.55}
+    h1,h2,h3,.logo{font-family:Manrope,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .demo-bar{background:var(--ink);color:#fff;font-size:12px;padding:8px 14px;text-align:center;letter-spacing:.02em}
+    header{position:sticky;top:0;z-index:5;background:rgba(245,240,232,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(36,34,31,.1)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:21px;font-weight:800;letter-spacing:1px}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:13px}
+    .button{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--wine);border-radius:3px;padding:13px 19px;background:var(--wine);color:#fff;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+    .button:hover{background:#603530;transform:translateY(-1px)}
+    .button.outline{background:transparent;color:var(--wine)}
+    .hero{padding:70px 0 78px}
+    .hero-grid{display:grid;grid-template-columns:1fr .9fr;gap:64px;align-items:center}
+    .eyebrow{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--wine)}
+    h1{font-size:clamp(46px,6.3vw,78px);font-weight:500;line-height:1.02;letter-spacing:-4px;margin:17px 0 20px}
+    .lead{max-width:500px;font-size:17px;color:var(--muted)}
+    .hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:27px}
+    .hero-art{min-height:450px;position:relative;overflow:hidden;background:var(--sage);border-radius:46% 46% 4px 4px;display:flex;align-items:center;justify-content:center}
+    .sun{position:absolute;width:68%;aspect-ratio:1;border-radius:50%;background:#dfcbb1;top:8%;left:17%}
+    .figure{position:absolute;width:43%;height:68%;left:31%;bottom:-9%;border-radius:48% 48% 9% 9%;background:linear-gradient(145deg,#8b5a4c,#603d37);transform:rotate(8deg)}
+    .figure:before{content:'';position:absolute;width:45%;aspect-ratio:1;border-radius:50%;background:#bb8f74;top:-15%;left:29%}
+    .figure:after{content:'';position:absolute;width:20%;height:77%;background:#e5d7c7;top:12%;left:39%;border-radius:50%;transform:rotate(-25deg)}
+    .art-label{position:absolute;bottom:18px;left:18px;background:var(--paper);padding:10px 13px;font-size:11px;letter-spacing:.04em}
+    section{padding:76px 0}
+    .section-head{max-width:620px;margin-bottom:32px}
+    h2{font-size:clamp(30px,4vw,47px);font-weight:500;letter-spacing:-1.6px;line-height:1.15;margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .class-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .class-card{background:var(--paper);padding:24px;border:1px solid var(--line);min-height:190px}
+    .class-no{font-size:10px;color:var(--wine);letter-spacing:1.2px;font-weight:700}
+    .class-card h3{font-size:20px;font-weight:600;margin:18px 0 8px}
+    .class-card p{color:var(--muted);font-size:14px;margin:0}
+    .schedule{background:#eae5dc}
+    .schedule-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+    .schedule-list{background:var(--paper);padding:9px 22px}
+    .slot{display:grid;grid-template-columns:90px 1fr auto;gap:12px;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);font-size:13px}
+    .slot:last-child{border-bottom:0}
+    .slot time{color:var(--wine);font-weight:700}
+    .slot small{color:var(--muted)}
+    .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .price-card{padding:24px;background:var(--paper);border:1px solid var(--line)}
+    .price-card.featured{background:var(--wine);color:#fffaf4;border-color:var(--wine)}
+    .price-card h3{font-size:17px;margin:0 0 17px}
+    .price{font:600 28px Manrope,sans-serif}
+    .price-card p{font-size:13px;opacity:.78;min-height:42px}
+    .teacher{background:var(--paper)}
+    .teacher-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px;align-items:center}
+    .portrait{min-height:280px;background:linear-gradient(135deg,#d7c6b3,#9ea48e);display:grid;place-items:center}
+    .portrait-shape{width:47%;height:74%;border-radius:50% 50% 4px 4px;background:linear-gradient(160deg,#a16e5a,#68473e);position:relative}
+    .portrait-shape:before{content:'';position:absolute;width:42%;aspect-ratio:1;border-radius:50%;background:#c49478;top:-12%;left:29%}
+    .teacher-copy p{color:var(--muted)}
+    .cta{background:var(--wine);color:#fffaf4;text-align:center;padding:66px 0}
+    .cta p{max-width:520px;margin:0 auto 22px;color:#eadbd2}
+    .cta .button{background:#fffaf4;border-color:#fffaf4;color:var(--wine)}
+    footer{padding:22px 0;color:var(--muted);font-size:12px}
+    .footer-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .toast{position:fixed;left:50%;bottom:22px;z-index:9;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:white;padding:13px 18px;font-size:13px;transition:.2s;max-width:calc(100% - 30px);text-align:center}
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:800px){.hero-grid,.schedule-grid,.teacher-grid{grid-template-columns:1fr;gap:30px}.hero{padding:48px 0}.hero-art{min-height:350px}.class-grid,.price-grid{grid-template-columns:1fr 1fr}.navlinks{gap:12px}}
+    @media(max-width:560px){.wrap{width:calc(100% - 30px)}.nav{height:64px}.navlinks{display:none}.nav>.button{padding:10px 12px;font-size:12px}.hero-art{min-height:280px}h1{letter-spacing:-2.7px}.class-grid,.price-grid{grid-template-columns:1fr}.slot{grid-template-columns:68px 1fr;gap:7px}.slot small{grid-column:2}.teacher-grid{gap:20px}section{padding:58px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Учебный проект ERMOLAB · Вымышленный бриф, не заказ клиента</div>
+  <header><div class="wrap nav"><a class="logo" href="#top">LENTO</a><nav class="navlinks" aria-label="Навигация"><a href="#classes">Направления</a><a href="#schedule">Расписание</a><a href="#prices">Абонементы</a><a href="#about">О студии</a></nav><button class="button book" type="button">Записаться</button></div></header>
+  <main id="top">
+    <section class="hero"><div class="wrap hero-grid">
+      <div><div class="eyebrow">Пилатес · растяжка · движение</div><h1>Почувствуй<br>свою линию</h1><p class="lead">Небольшая студия движения, где можно заниматься в комфортном темпе и уделить время себе.</p><div class="hero-actions"><a class="button" href="#classes">Выбрать направление</a><button class="button outline book" type="button">Записаться на занятие</button></div></div>
+      <div class="hero-art" role="img" aria-label="Абстрактная иллюстрация в тёплых природных оттенках"><div class="sun"></div><div class="figure"></div><div class="art-label">Двигайся в своём ритме</div></div>
+    </div></section>
+    <section id="classes"><div class="wrap"><div class="section-head"><div class="eyebrow">Направления</div><h2>Выбери занятие под себя</h2><p>Занятия проходят в небольших группах. Для первого визита можно выбрать любой базовый формат.</p></div><div class="class-grid">
+      <article class="class-card"><div class="class-no">01 / PILATES</div><h3>Пилатес на коврике</h3><p>Спокойная практика с вниманием к движению, дыханию и осанке.</p></article>
+      <article class="class-card"><div class="class-no">02 / STRETCH</div><h3>Мягкая растяжка</h3><p>Плавные упражнения на мобильность и комфортную амплитуду.</p></article>
+      <article class="class-card"><div class="class-no">03 / PERSONAL</div><h3>Персональное занятие</h3><p>Индивидуальный формат с программой, согласованной с тренером.</p></article>
+    </div></div></section>
+    <section class="schedule" id="schedule"><div class="wrap schedule-grid"><div class="section-head"><div class="eyebrow">Расписание</div><h2>Найди удобное время</h2><p>Пример расписания на неделю. В реальном проекте его можно заменить на актуальную запись студии.</p></div><div class="schedule-list">
+      <div class="slot"><time>ПН · 09:00</time><span>Пилатес на коврике</span><small>55 мин</small></div>
+      <div class="slot"><time>ВТ · 18:30</time><span>Мягкая растяжка</span><small>50 мин</small></div>
+      <div class="slot"><time>СР · 10:00</time><span>Пилатес на коврике</span><small>55 мин</small></div>
+      <div class="slot"><time>ЧТ · 19:00</time><span>Мягкая растяжка</span><small>50 мин</small></div>
+      <div class="slot"><time>СБ · 11:00</time><span>Пилатес на коврике</span><small>55 мин</small></div>
+    </div></div></section>
+    <section id="prices"><div class="wrap"><div class="section-head"><div class="eyebrow">Стоимость</div><h2>Начни с подходящего формата</h2><p>Цены указаны для демонстрации макета и выдуманы специально для учебного проекта.</p></div><div class="price-grid">
+      <article class="price-card"><h3>Пробное занятие</h3><div class="price">700 ₽</div><p>Одно групповое занятие, чтобы познакомиться со студией.</p><button class="button outline book" type="button">Выбрать</button></article>
+      <article class="price-card featured"><h3>Абонемент · 4 занятия</h3><div class="price">2 800 ₽</div><p>Четыре посещения в течение одного месяца.</p><button class="button book" type="button">Выбрать</button></article>
+      <article class="price-card"><h3>Персональная сессия</h3><div class="price">2 200 ₽</div><p>Индивидуальная встреча с тренером, 55 минут.</p><button class="button outline book" type="button">Выбрать</button></article>
+    </div></div></section>
+    <section class="teacher" id="about"><div class="wrap teacher-grid"><div class="portrait" role="img" aria-label="Иллюстрация тренера"><div class="portrait-shape"></div></div><div class="teacher-copy"><div class="eyebrow">О студии</div><h2>Пространство для движения</h2><p>LENTO — вымышленная студия для демонстрационного проекта. Здесь продуманы структура страницы, блоки направлений, расписание, стоимость занятий и понятный путь к записи.</p><p>Тренер, расписание, цены и название созданы для учебного примера и не относятся к реальному бизнесу.</p><a class="button" href="#top">Вернуться наверх</a></div></div></section>
+    <section class="cta"><div class="wrap"><div class="eyebrow" style="color:#eadbd2">Первый шаг</div><h2>Выбери занятие и приходи знакомиться</h2><p>Кнопка записи в этой демо-версии ничего не отправляет и не собирает данные.</p><button class="button book" type="button">Попробовать запись</button></div></section>
+  </main>
+  <footer><div class="wrap footer-row"><span>LENTO · Учебный концепт ERMOLAB</span><a href="index.html#projects">← Вернуться в портфолио</a></div></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script>
+    const toast = document.querySelector("#toast");
+    let toastTimer;
+    document.querySelectorAll(".book").forEach(button => button.addEventListener("click", () => {
+      toast.textContent = "Это демонстрация: запись не отправляется. Для реального сайта подключается форма или Telegram.";
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 4200);
+    }));
+  </script>
+</body>
+</html>
