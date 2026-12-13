@@ -1,28 +1,126 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="ERMOLAB — создаём сайты, лендинги, анкеты, тесты и интерактивные страницы для экспертов и бизнеса.">
-<title>ERMOLAB — сайты и интерактивные решения</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f7f3ed;--paper:#fffdf9;--sand:#e9dfd2;--coffee:#574537;--brown:#3e332b;--muted:#827467;--line:#e8dfd5;--accent:#a68c72;--shadow:0 18px 55px rgba(73,54,38,.08)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--brown);font-family:'DM Sans',sans-serif;line-height:1.65}h1,h2,h3,.brand{font-family:Manrope,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}header{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(87,69,55,.09)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font-size:22px;font-weight:800;letter-spacing:-.8px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:13px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;background:var(--coffee);color:white;font-size:14px;font-weight:600;border:1px solid var(--coffee);transition:.2s}.btn:hover{transform:translateY(-2px);background:#403226}.btn.light{background:transparent;color:var(--coffee)}.hero{padding:90px 0 84px}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#927b65;text-transform:uppercase;letter-spacing:1.8px;font-size:10px;font-weight:700}.eyebrow:before{content:'';width:25px;height:1px;background:#b69e85}h1{font-size:clamp(42px,5.5vw,66px);line-height:1.08;letter-spacing:-2.8px;font-weight:600;margin:20px 0}.lead{max-width:560px;color:var(--muted);font-size:18px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.hero-art{min-height:390px;border-radius:16px;background:linear-gradient(145deg,rgba(87,69,55,.08),rgba(87,69,55,.02)),radial-gradient(circle at 75% 25%,#d7c6b3 0 12%,transparent 12.5%),linear-gradient(135deg,#eee5da,#d9c9b8 55%,#c7b29c);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:'';position:absolute;border:1px solid rgba(87,69,55,.25);border-radius:18px;transform:rotate(-12deg)}.hero-art:before{width:62%;height:65%;top:16%;left:18%;background:rgba(255,253,249,.42);box-shadow:22px 22px 0 rgba(87,69,55,.08)}.hero-art:after{width:38%;height:43%;top:29%;left:31%;background:rgba(255,253,249,.65)}.art-label{position:absolute;z-index:1;bottom:25px;left:28px;background:var(--paper);padding:14px 18px;border-radius:9px;font:600 13px Manrope;box-shadow:var(--shadow)}section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font-size:clamp(30px,4vw,43px);line-height:1.2;letter-spacing:-1.5px;font-weight:600;margin:13px 0}.section-head p{color:var(--muted);margin:0}.projects{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#faf7f2;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.visual{height:185px;padding:22px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eee5da,#d9c9b8)}.visual.quiz{background:linear-gradient(135deg,#e9dfd2,#cdbba8)}.visual.form{background:linear-gradient(135deg,#f1e9df,#d8c8b7)}.visual.dashboard{background:linear-gradient(135deg,#e9dfd2,#c5b29d)}.mock{width:75%;height:125px;background:#fffdf9;border:1px solid rgba(87,69,55,.15);border-radius:8px;box-shadow:0 12px 30px rgba(73,54,38,.12);padding:15px;display:flex;flex-direction:column;gap:9px}.mock i{height:7px;border-radius:10px;background:#e6dbcf;width:80%}.mock i:nth-child(2){width:55%}.mock b{height:25px;width:48%;border-radius:5px;background:#8b725b;margin-top:auto}.card-body{padding:23px;display:flex;flex-direction:column;flex:1}.tag{color:#9a8066;font-size:10px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase}.card h3{font-size:20px;margin:9px 0}.card p{color:var(--muted);font-size:14px;margin:0 0 20px}.card .btn{margin-top:auto;align-self:flex-start}.services{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.service-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.service{padding:19px;border:1px solid var(--line);border-radius:9px;background:rgba(255,253,249,.65);font-weight:600;font-size:14px}.service small{display:block;color:#aa9076;font-size:11px;margin-bottom:7px}.cta{background:var(--coffee);color:#fffaf4;text-align:center;padding:75px 0}.cta h2{max-width:720px;margin:0 auto 14px;font-size:clamp(31px,4vw,45px);line-height:1.2}.cta p{max-width:570px;margin:0 auto 25px;color:#d9cbbd}.cta .btn{background:#f4ede4;color:var(--coffee);border-color:#f4ede4}footer{padding:25px 0;color:#958679;font-size:12px}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}@media(max-width:800px){.navlinks{display:none}.hero{padding:55px 0}.hero-grid,.services{grid-template-columns:1fr;gap:32px}.hero-art{min-height:290px}.cards{grid-template-columns:1fr}.visual{height:165px}section{padding:60px 0}}@media(max-width:480px){.wrap{width:calc(100% - 30px)}.nav{min-height:66px}.nav .btn{padding:10px 12px;font-size:12px}h1{letter-spacing:-1.7px}.lead{font-size:16px}.service-list{grid-template-columns:1fr}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ERMOLAB — сайты, лендинги и интерактивные решения для экспертов и небольшого бизнеса.">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>ERMOLAB — сайты и веб-разработка</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f3ed;--paper:#fffdf9;--sand:#e9dfd2;--coffee:#574537;--brown:#3e332b;--muted:#827467;--line:#e8dfd5;--accent:#a68c72;--shadow:0 18px 55px rgba(73,54,38,.08)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--brown);font-family:'DM Sans',sans-serif;line-height:1.65}
+    h1,h2,h3,.brand{font-family:Manrope,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{position:sticky;top:0;z-index:5;background:rgba(247,243,237,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(87,69,55,.09)}
+    .nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{font-size:22px;font-weight:800;letter-spacing:-.8px}
+    .navlinks{display:flex;gap:23px;color:var(--muted);font-size:13px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;background:var(--coffee);color:white;font-size:14px;font-weight:600;border:1px solid var(--coffee);transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px);background:#403226}
+    .btn.light{background:transparent;color:var(--coffee)}
+    .hero{padding:82px 0 74px}
+    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:54px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#927b65;text-transform:uppercase;letter-spacing:1.8px;font-size:10px;font-weight:700}
+    .eyebrow:before{content:'';width:25px;height:1px;background:#b69e85}
+    h1{font-size:clamp(42px,5.5vw,66px);line-height:1.08;letter-spacing:-2.8px;font-weight:600;margin:18px 0}
+    .lead{max-width:590px;color:var(--muted);font-size:17px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:27px}
+    .availability{display:flex;align-items:center;gap:9px;margin-top:24px;color:var(--muted);font-size:13px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#73856a;box-shadow:0 0 0 4px rgba(115,133,106,.13)}
+    .hero-art{min-height:380px;border-radius:16px;background:linear-gradient(145deg,rgba(87,69,55,.06),rgba(87,69,55,.01)),linear-gradient(135deg,#eee5da,#d9c9b8 55%,#c7b29c);box-shadow:var(--shadow);position:relative;overflow:hidden;padding:32px;display:flex;align-items:center;justify-content:center}
+    .browser{width:min(100%,390px);background:var(--paper);border:1px solid rgba(87,69,55,.14);border-radius:11px;box-shadow:0 24px 60px rgba(73,54,38,.16);overflow:hidden;transform:rotate(-3deg)}
+    .browser-top{height:34px;background:#f1ece5;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 12px}
+    .browser-top i{width:6px;height:6px;border-radius:50%;background:#c9b9a7}
+    .browser-content{padding:25px}
+    .browser-label{font-size:9px;letter-spacing:1.3px;color:#a0876d;font-weight:700}
+    .browser-title{font:700 20px/1.2 Manrope,sans-serif;margin:12px 0}
+    .browser-line{height:7px;border-radius:8px;background:#e9dfd4;margin:8px 0;width:88%}
+    .browser-line.short{width:58%}
+    .browser-button{width:112px;height:27px;border-radius:5px;background:var(--coffee);margin-top:19px}
+    .art-note{position:absolute;bottom:24px;left:25px;padding:11px 15px;border-radius:8px;background:var(--paper);font:600 12px Manrope,sans-serif;box-shadow:var(--shadow)}
+    section{padding:74px 0}
+    .section-head{max-width:700px;margin-bottom:32px}
+    .section-head h2{font-size:clamp(29px,4vw,42px);line-height:1.2;letter-spacing:-1.4px;font-weight:600;margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .projects{background:var(--paper)}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:#faf7f2;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;min-height:245px;transition:transform .2s,box-shadow .2s}
+    .card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+    .visual{width:34%;min-width:145px;padding:16px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#eee5da,#d9c9b8)}
+    .visual.quiz{background:linear-gradient(135deg,#e9dfd2,#cdbba8)}
+    .visual.form{background:linear-gradient(135deg,#f1e9df,#d8c8b7)}
+    .visual.dashboard{background:linear-gradient(135deg,#e9dfd2,#c5b29d)}
+    .mock{width:100%;height:130px;background:#fffdf9;border:1px solid rgba(87,69,55,.15);border-radius:8px;box-shadow:0 12px 30px rgba(73,54,38,.12);padding:13px;display:flex;flex-direction:column;gap:8px}
+    .mock i{height:6px;border-radius:10px;background:#e6dbcf;width:80%}
+    .mock i:nth-child(2){width:55%}
+    .mock b{height:22px;width:50%;border-radius:5px;background:#8b725b;margin-top:auto}
+    .card-body{padding:20px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+    .tag{color:#9a8066;font-size:9px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+    .card h3{font-size:18px;margin:6px 0}
+    .card p{color:var(--muted);font-size:13px;line-height:1.5;margin:0 0 15px}
+    .card .btn{margin-top:auto;padding:9px 13px;font-size:12px}
+    .services{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:start}
+    .service-list{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+    .service{padding:17px;border:1px solid var(--line);border-radius:9px;background:rgba(255,253,249,.7);font-weight:600;font-size:14px}
+    .service small{display:block;color:#aa9076;font-size:10px;margin-bottom:6px;letter-spacing:.8px}
+    .tools{background:#eee7de}
+    .tool-row{display:flex;flex-wrap:wrap;gap:10px}
+    .tool{padding:11px 16px;border:1px solid #d8cbbd;background:rgba(255,253,249,.72);border-radius:999px;font-size:13px;font-weight:600;color:#675544}
+    .workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .step{padding:20px;border-top:1px solid #cbb9a5}
+    .step-num{font:700 11px Manrope,sans-serif;color:#a0876d;letter-spacing:1px}
+    .step h3{font-size:16px;margin:9px 0 5px}
+    .step p{font-size:13px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start}
+    .about-copy{color:var(--muted);max-width:540px}
+    .ready-box{padding:23px;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+    .ready-box h3{margin:0 0 12px;font-size:17px}
+    .ready-box ul{padding-left:19px;margin:0;color:var(--muted);font-size:14px}
+    .ready-box li+li{margin-top:7px}
+    .cta{background:var(--coffee);color:#fffaf4;text-align:center;padding:68px 0}
+    .cta h2{max-width:720px;margin:0 auto 13px;font-size:clamp(30px,4vw,44px);line-height:1.2}
+    .cta p{max-width:590px;margin:0 auto 24px;color:#d9cbbd}
+    .cta .btn{background:#f4ede4;color:var(--coffee);border-color:#f4ede4}
+    footer{padding:23px 0;color:#958679;font-size:12px}
+    .foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:850px){.navlinks{gap:13px}.hero-grid,.services{grid-template-columns:1fr;gap:30px}.hero{padding:56px 0}.hero-art{min-height:300px}.cards{grid-template-columns:1fr}.workflow{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:600px){.wrap{width:calc(100% - 30px)}.nav{min-height:66px}.navlinks{display:none}.nav>.btn{padding:10px 12px;font-size:12px}h1{letter-spacing:-1.8px}.lead{font-size:16px}.hero-art{min-height:260px;padding:20px}.browser-content{padding:20px}.art-note{bottom:15px;left:15px}.card{display:block}.visual{width:100%;height:145px;min-width:0}.mock{width:75%;height:108px}.card-body{min-height:205px}.service-list{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr;gap:18px}section{padding:58px 0}}
+    @media(max-width:390px){.service-list,.workflow{grid-template-columns:1fr}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top">ERMOLAB</a><nav class="navlinks"><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#about">О студии</a></nav><a class="btn" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Оставить заявку</a></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top">ERMOLAB</a><nav class="navlinks" aria-label="Основная навигация"><a href="#projects">Работы</a><a href="#services">Услуги</a><a href="#process">Как работаю</a><a href="#tools">Инструменты</a></nav><a class="btn" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Обсудить задачу</a></div></header>
 <main id="top">
-<section class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">ERMOLAB</div><h1>Цифровые решения, которые помогают расти</h1><p class="lead">Создаём понятные и красивые сайты, анкеты, тесты и интерактивные страницы для экспертов, наставников и небольшого бизнеса.</p><div class="actions"><a class="btn" href="#projects">Посмотреть проекты</a><a class="btn light" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Обсудить задачу ↗</a></div></div><div class="hero-art" role="img" aria-label="Абстрактная композиция из карточек и интерфейсов"><div class="art-label">Идея → структура → готовый сайт</div></div></div></section>
-<section class="projects" id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Портфолио</div><h2>Сайты и цифровые проекты</h2><p>Здесь собраны сайты, интерактивные проекты и учебная демонстрация панели заявок.</p></div><div class="cards">
-<article class="card"><div class="visual quiz"><div class="mock"><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Тест · Профориентация</div><h3>Команда ассистентов</h3><p>Интерактивный тест, который помогает оценить интерес к профессии онлайн-ассистента и получить персональный результат.</p><a class="btn" href="https://assistant-team-site.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
-<article class="card"><div class="visual form"><div class="mock"><i></i><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Анкета · Сбор заявок</div><h3>Ваш запрос</h3><p>Универсальная анкета для экспертов и специалистов. Ответы отправляются прямо в Telegram.</p><a class="btn" href="https://vash-zapros.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
-<article class="card"><div class="visual"><div class="mock"><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Сайт · Наставничество</div><h3>Точка роста</h3><p>Одностраничный сайт бизнес-наставника с описанием направлений работы и удобной связью через Telegram.</p><a class="btn" href="https://tochka-rosta-dusky.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
-<article class="card"><div class="visual dashboard"><div class="mock"><i></i><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Дашборд · демо</div><h3>Панель заявок</h3><p>Учебная панель с поиском, фильтром и сменой статусов на выдуманных данных. Без отправки и хранения личной информации.</p><a class="btn" href="demo.html">Открыть демо ↗</a></div></article>
-</div></div></section>
-<section id="services"><div class="wrap services"><div class="section-head"><div class="eyebrow">Чем можем помочь</div><h2>От простой страницы до интерактивного инструмента</h2><p>Подбираем формат под задачу: чтобы клиенту было легко разобраться, оставить заявку или сделать следующий шаг.</p></div><div class="service-list"><div class="service"><small>01</small>Сайты и лендинги</div><div class="service"><small>02</small>Анкеты и формы</div><div class="service"><small>03</small>Тесты и квизы</div><div class="service"><small>04</small>Интерактивные страницы</div><div class="service"><small>05</small>Страницы для экспертов</div><div class="service"><small>06</small>Сбор заявок в Telegram</div></div></div></section>
-<section id="about" style="padding-top:10px"><div class="wrap"><div class="section-head"><div class="eyebrow">О студии</div><h2>Технологии — простым языком</h2><p>Мы помогаем превращать идеи в работающие цифровые решения. В основе каждого проекта — ясная задача, аккуратный дизайн и удобство для человека.</p></div></div></section>
-<section class="cta"><div class="wrap"><h2>Расскажите, что хотите создать</h2><p>Заполните короткую анкету — так мы лучше поймём вашу задачу и сможем обсудить подходящий формат.</p><a class="btn" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Оставить заявку ↗</a></div></section>
-</main><footer><div class="wrap foot"><span class="brand">ERMOLAB</span><span>Сайты · анкеты · тесты · интерактивные решения</span></div></footer>
-</body></html>
-
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Веб-разработка · ERMOLAB</div><h1>Сайты и цифровые решения для вашего проекта</h1><p class="lead">Создаю одностраничные сайты, страницы услуг, квизы и формы. Работаю с HTML, CSS и JavaScript, а также собираю сайты в конструкторах Tilda и Webflow. Для каждой задачи выбираю понятный формат и заранее показываю результат в демо.</p><div class="hero-actions"><a class="btn" href="#projects">Посмотреть работы</a><a class="btn light" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Написать в Telegram ↗</a></div><div class="availability"><span class="dot" aria-hidden="true"></span>Открыт к небольшим задачам и работе в команде</div></div>
+    <div class="hero-art" role="img" aria-label="Макет сайта в браузере"><div class="browser"><div class="browser-top"><i></i><i></i><i></i></div><div class="browser-content"><div class="browser-label">ВАШ ПРОЕКТ В ИНТЕРНЕТЕ</div><div class="browser-title">Идея становится<br>понятным сайтом</div><div class="browser-line"></div><div class="browser-line short"></div><div class="browser-button"></div></div></div><div class="art-note">Задача → демо → согласование → запуск</div></div>
+  </div></section>
+  <section class="projects" id="projects"><div class="wrap"><div class="section-head"><div class="eyebrow">Портфолио</div><h2>Сайты и интерактивные проекты</h2><p>Примеры сайтов, форм, тестов и интерфейсов. В каждой работе важны ясная структура, удобство на телефоне и понятный следующий шаг.</p></div><div class="cards">
+    <article class="card"><div class="visual quiz"><div class="mock"><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Интерактивный тест</div><h3>Команда ассистентов</h3><p>Профориентационный тест с вопросами и персональным результатом для пользователя.</p><a class="btn" href="https://assistant-team-site.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
+    <article class="card"><div class="visual form"><div class="mock"><i></i><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Анкета · Telegram</div><h3>Ваш запрос</h3><p>Форма для сбора обращений с отправкой ответа в Telegram.</p><a class="btn" href="https://vash-zapros.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
+    <article class="card"><div class="visual"><div class="mock"><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Одностраничный сайт</div><h3>Точка роста</h3><p>Сайт бизнес-наставника с описанием услуг и удобной связью через Telegram.</p><a class="btn" href="https://tochka-rosta-dusky.vercel.app/" target="_blank" rel="noopener">Открыть проект ↗</a></div></article>
+    <article class="card"><div class="visual dashboard"><div class="mock"><i></i><i></i><i></i><i></i><b></b></div></div><div class="card-body"><div class="tag">Интерфейс · демо</div><h3>Панель заявок</h3><p>Учебная демо-панель с поиском, фильтром и сменой статусов на выдуманных данных.</p><a class="btn" href="demo.html">Открыть демо ↗</a></div></article>
+  </div></div></section>
+  <section id="services"><div class="wrap services"><div class="section-head"><div class="eyebrow">Что могу сделать</div><h2>Небольшие веб-задачи — от идеи до готовой страницы</h2><p>Можно прийти с готовым описанием или просто с идеей. Сначала уточним цель, материалы и нужный результат.</p></div><div class="service-list">
+    <div class="service"><small>01 · САЙТЫ</small>Лендинг или сайт-визитка</div><div class="service"><small>02 · КОНСТРУКТОРЫ</small>Страница на Tilda или Webflow</div><div class="service"><small>03 · ДОРАБОТКИ</small>Правки текста, блоков и адаптации</div><div class="service"><small>04 · ИНТЕРАКТИВ</small>Квиз, анкета или форма</div><div class="service"><small>05 · TELEGRAM</small>Отправка заявок в Telegram</div><div class="service"><small>06 · АВТОМАТИЗАЦИЯ</small>Простой Telegram-бот по сценарию</div>
+  </div></div></section>
+  <section class="tools" id="tools"><div class="wrap"><div class="section-head"><div class="eyebrow">Инструменты</div><h2>Подбираю инструменты под задачу</h2><p>Использую код для гибкости, конструкторы для быстрой сборки, а GitHub и Vercel — чтобы хранить проект и показывать демо до публикации.</p></div><div class="tool-row"><span class="tool">HTML</span><span class="tool">CSS</span><span class="tool">JavaScript</span><span class="tool">Tilda</span><span class="tool">Webflow</span><span class="tool">GitHub</span><span class="tool">Vercel</span><span class="tool">Telegram</span></div></div></section>
+  <section id="process"><div class="wrap"><div class="section-head"><div class="eyebrow">Понятный процесс</div><h2>Сначала согласуем — потом запускаем</h2><p>Ты видишь промежуточный результат и можешь дать обратную связь до публикации сайта.</p></div><div class="workflow">
+    <article class="step"><div class="step-num">ШАГ 01</div><h3>Обсуждаем задачу</h3><p>Уточняем цель, аудиторию, материалы и примеры, которые нравятся.</p></article>
+    <article class="step"><div class="step-num">ШАГ 02</div><h3>Фиксируем объём</h3><p>Договариваемся, что входит в работу, какие сроки и что нужно от клиента.</p></article>
+    <article class="step"><div class="step-num">ШАГ 03</div><h3>Показываю демо</h3><p>Собираю рабочий черновик, проверяем его вместе и вносим согласованные правки.</p></article>
+    <article class="step"><div class="step-num">ШАГ 04</div><h3>Передаю результат</h3><p>После согласования публикую сайт и объясняю, как пользоваться готовой страницей.</p></article>
+  </div></div></section>
+  <section id="about"><div class="wrap about-grid"><div><div class="eyebrow">Обо мне</div><div class="section-head"><h2>Делаю цифровые задачи понятными</h2><p class="about-copy">Я развиваю ERMOLAB и создаю сайты и небольшие веб-инструменты для специалистов и проектов. Люблю, когда работа устроена прозрачно: понятная задача, короткие этапы, промежуточный показ и согласованный результат.</p></div></div><div class="ready-box"><h3>С какими задачами можно обратиться</h3><ul><li>Собрать простую одностраничную страницу по готовому описанию.</li><li>Поправить или добавить отдельный блок на сайте.</li><li>Сделать форму, квиз или передачу заявки в Telegram.</li><li>Подготовить демо и вместе проверить его до публикации.</li></ul></div></div></section>
+  <section class="cta"><div class="wrap"><h2>Есть небольшая задача для сайта?</h2><p>Расскажи, что нужно сделать. Вместе оценим объём и сроки, а если задача подойдёт — я подготовлю демо для проверки.</p><a class="btn" href="https://t.me/Anastasiya_Ermolovich" target="_blank" rel="noopener">Написать и обсудить ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span class="brand">ERMOLAB</span><span>Сайты · лендинги · квизы · формы · Telegram-интеграции</span></div></footer>
+</body>
+</html>
