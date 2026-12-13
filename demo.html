@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Учебная демонстрация панели заявок ERMOLAB с выдуманными данными.">
+  <meta name="theme-color" content="#f7f3ed">
+  <title>Демо-панель заявок — ERMOLAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#f7f3ed;--paper:#fffdf9;--sand:#e9dfd2;--coffee:#574537;--brown:#3e332b;--muted:#827467;--line:#e8dfd5;--accent:#a68c72;--green:#55705b;--amber:#9a6c2f;--shadow:0 18px 55px rgba(73,54,38,.08)}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--brown);font-family:'DM Sans',sans-serif;line-height:1.55}
+    h1,h2,.brand{font-family:Manrope,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{background:rgba(247,243,237,.94);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-size:21px;font-weight:800;letter-spacing:-.7px}
+    .back{color:var(--coffee);font-size:14px;font-weight:600}
+    main{padding:54px 0 72px}
+    .eyebrow{display:flex;align-items:center;gap:9px;color:#927b65;text-transform:uppercase;letter-spacing:1.7px;font-size:10px;font-weight:700}
+    .eyebrow:before{content:'';width:24px;height:1px;background:#b69e85}
+    h1{font-size:clamp(34px,5vw,52px);line-height:1.1;letter-spacing:-2px;margin:12px 0}
+    .intro{color:var(--muted);max-width:680px;margin:0}
+    .notice{margin:25px 0 30px;padding:14px 17px;border:1px solid #dfd1c0;border-radius:9px;background:#f1e9df;color:#675544;font-size:13px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:24px}
+    .stat{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:18px 20px}
+    .stat-label{color:var(--muted);font-size:12px}
+    .stat-value{display:block;font:700 29px Manrope,sans-serif;margin-top:3px}
+    .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 13px}
+    .toolbar h2{font-size:18px;margin:0}
+    .controls{display:flex;gap:10px;flex-wrap:wrap}
+    input,select,.reset{font:inherit;border:1px solid var(--line);border-radius:7px;background:var(--paper);color:var(--brown);padding:10px 12px}
+    input{width:min(260px,100%)}
+    select{cursor:pointer}
+    .reset{cursor:pointer;font-size:13px;color:var(--coffee);font-weight:600}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:11px;background:var(--paper)}
+    table{width:100%;border-collapse:collapse;min-width:670px;text-align:left}
+    th,td{padding:15px 17px;border-bottom:1px solid #eee7df}
+    th{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);font-weight:700}
+    td{font-size:14px}
+    tbody tr:last-child td{border-bottom:0}
+    .request-title{font-weight:700}
+    .request-id{color:var(--muted);font-size:12px}
+    .status{min-width:132px;padding:8px 10px;font-size:12px}
+    .empty{text-align:center;color:var(--muted);padding:30px}
+    footer{padding:22px 0;color:#958679;font-size:12px;border-top:1px solid var(--line)}
+    @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}.toolbar{align-items:flex-start;flex-direction:column}.controls{width:100%}.controls input{flex:1;min-width:150px}}
+    @media(max-width:430px){.wrap{width:calc(100% - 28px)}main{padding-top:38px}.stat{padding:14px}.stat-value{font-size:25px}.back{font-size:12px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="index.html">ERMOLAB</a><a class="back" href="index.html#projects">← Вернуться к проектам</a></div></header>
+  <main class="wrap">
+    <div class="eyebrow">Интерактивная демо-версия</div>
+    <h1>Панель заявок</h1>
+    <p class="intro">Пример того, как можно просматривать обращения и следить за их статусом в одном месте.</p>
+    <div class="notice"><strong>Это учебная демонстрация.</strong> Все записи выдуманы. Изменения действуют только пока открыта эта страница: данные не отправляются и не сохраняются в базе.</div>
+    <section class="stats" aria-label="Сводка по заявкам">
+      <article class="stat"><span class="stat-label">Всего заявок</span><strong class="stat-value" id="total-count">0</strong></article>
+      <article class="stat"><span class="stat-label">Новые</span><strong class="stat-value" id="new-count">0</strong></article>
+      <article class="stat"><span class="stat-label">В работе</span><strong class="stat-value" id="progress-count">0</strong></article>
+      <article class="stat"><span class="stat-label">Завершены</span><strong class="stat-value" id="done-count">0</strong></article>
+    </section>
+    <div class="toolbar">
+      <h2>Список заявок</h2>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Найти по названию" aria-label="Найти заявку по названию">
+        <select id="filter" aria-label="Фильтр по статусу">
+          <option value="all">Все статусы</option>
+          <option value="Новая">Новые</option>
+          <option value="В работе">В работе</option>
+          <option value="Завершена">Завершённые</option>
+        </select>
+        <button class="reset" id="reset" type="button">Сбросить демо</button>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Номер</th><th>Задача</th><th>Тип проекта</th><th>Дата</th><th>Статус</th></tr></thead>
+        <tbody id="requests"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden>По этому запросу ничего не найдено.</div>
+    </div>
+  </main>
+  <footer><div class="wrap">ERMOLAB · Демонстрационные данные</div></footer>
+  <script>
+    const initialRequests = [
+      {id: 104, title: "Лендинг для эксперта", type: "Сайт", date: "13 дек. 2026", status: "Новая"},
+      {id: 103, title: "Квиз с результатом", type: "Тест", date: "12 дек. 2026", status: "В работе"},
+      {id: 102, title: "Страница программы", type: "Сайт", date: "11 дек. 2026", status: "Завершена"},
+      {id: 101, title: "Анкета предзаписи", type: "Форма", date: "10 дек. 2026", status: "В работе"},
+      {id: 100, title: "Мини-сайт портфолио", type: "Сайт", date: "9 дек. 2026", status: "Новая"},
+      {id: 99, title: "Интерактивная страница", type: "Демо", date: "8 дек. 2026", status: "Завершена"}
+    ];
+    let requests = initialRequests.map(request => ({...request}));
+    const body = document.querySelector("#requests");
+    const search = document.querySelector("#search");
+    const filter = document.querySelector("#filter");
+    const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+    function render() {
+      const term = search.value.trim().toLowerCase();
+      const status = filter.value;
+      const visible = requests.filter(request =>
+        request.title.toLowerCase().includes(term) && (status === "all" || request.status === status)
+      );
+      body.innerHTML = visible.map(request => `
+        <tr>
+          <td><span class="request-id">#${request.id}</span></td>
+          <td><span class="request-title">${escapeHtml(request.title)}</span></td>
+          <td>${escapeHtml(request.type)}</td>
+          <td>${escapeHtml(request.date)}</td>
+          <td>
+            <label class="sr-only" for="status-${request.id}">Статус заявки #${request.id}</label>
+            <select class="status" id="status-${request.id}" data-id="${request.id}">
+              ${["Новая","В работе","Завершена"].map(option => `<option value="${option}" ${request.status === option ? "selected" : ""}>${option}</option>`).join("")}
+            </select>
+          </td>
+        </tr>`).join("");
+      document.querySelector("#empty").hidden = visible.length > 0;
+      document.querySelector("#total-count").textContent = requests.length;
+      document.querySelector("#new-count").textContent = requests.filter(request => request.status === "Новая").length;
+      document.querySelector("#progress-count").textContent = requests.filter(request => request.status === "В работе").length;
+      document.querySelector("#done-count").textContent = requests.filter(request => request.status === "Завершена").length;
+    }
+    search.addEventListener("input", render);
+    filter.addEventListener("change", render);
+    body.addEventListener("change", event => {
+      const id = Number(event.target.dataset.id);
+      if (!id) return;
+      const request = requests.find(item => item.id === id);
+      if (request) request.status = event.target.value;
+      render();
+    });
+    document.querySelector("#reset").addEventListener("click", () => {
+      requests = initialRequests.map(request => ({...request}));
+      search.value = "";
+      filter.value = "all";
+      render();
+    });
+    render();
+  </script>
+</body>
+</html>
